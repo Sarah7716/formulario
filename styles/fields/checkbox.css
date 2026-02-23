@@ -1,0 +1,52 @@
+.terms-wrapper {
+    margin-top: 3rem;
+    display: flex;
+    gap: .75rem;
+    align-items: flex-start; 
+
+    & label {
+        cursor: pointer; 
+        user-select: none;
+    }
+
+    & strong {
+        font-weight: 500;
+        color: var(--text-highlight);
+    }
+}
+
+.checkbox-wrapper {
+    position: relative;
+    
+    width: 1.5rem; 
+    height: 1.5rem;
+    flex-shrink: 0; 
+
+    & input[type="checkbox"] {
+        all: unset;
+        position: absolute;
+        inset: 0;
+        cursor: pointer;
+        z-index: 2; 
+    }
+
+    .checkbox-image {
+        position: absolute;
+        inset: 0;
+        background-image: url(../../assets/icons/checkbox-default.png);
+        background-size: contain;
+        background-repeat: no-repeat;
+        z-index: 1;
+    }
+
+    /
+    &:hover .checkbox-image,
+    &:focus-within .checkbox-image {
+        background-image: url(../../assets/icons/checkbox-hover.png);
+    }
+
+    
+    &:has(:checked) .checkbox-image {
+        background-image: url(../../assets/icons/checkbox-checked.png);
+    }
+}
