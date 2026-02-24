@@ -23,9 +23,14 @@ fieldset + fieldset{
 }
 
 
-.actions-wrapper {
+
+.actions.wrapper {
     margin-top: 3rem;
     display: flex;
-    position: left;
     gap: 1rem;
+    
+    
+    justify-content: center; 
+    
+    width: 100%;
 }
